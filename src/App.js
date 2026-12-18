@@ -15,13 +15,14 @@ export function App() {
     e.preventDefault();
     setLoading(true);
     try {
-      const result = await openai.createCompletion({
-        model: "gpt-3.5-turbo",
-        messages: [{ role: "user", content: "Hello world" }],
-        // prompt: inputValue,
-        // temperature: 0.5,
-        // max_tokens: 4000,
-      });
+      console.log(openai);
+      // const result = await openai.createCompletion({
+      //   model: "gpt-3.5-turbo",
+      //   messages: [{ role: "user", content: "Hello world" }],
+      //   // prompt: inputValue,
+      //   // temperature: 0.5,
+      //   max_tokens: 4000,
+      // });
       //console.log("response", result.data.choices[0].text);
       setApiResponse(result.data.choices[0].text);
     } catch (e) {
